@@ -1,4 +1,4 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><title>Guessball</title><body><p role="status">Cargando Guessball…</p><script>
-const path=location.pathname.startsWith('/guessball-poc/matchday/')?'/guessball-poc/matchday/404.html':'/guessball-poc/legacy-404.html';
+const path=location.pathname.startsWith('/guessball-poc/matchday/')?'/guessball-poc/matchday/404.html':location.pathname.startsWith('/guessball-poc/demo/')?'/guessball-poc/demo/404.html':'/guessball-poc/legacy-404.html';
 fetch(path,{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error();return response.text();}).then(html=>{document.open();document.write(html);document.close();}).catch(()=>{document.body.textContent='No hemos podido abrir Guessball. Recarga la página para volver a intentarlo.';});
 </script></body></html>
