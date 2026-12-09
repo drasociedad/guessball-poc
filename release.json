@@ -1,0 +1,9 @@
+{
+  "name": "Predict 90",
+  "sourceCommit": "2b01f82dc428c4ce8a88116a65fa6e090ca671e5",
+  "sourceBranch": "main",
+  "publishedAt": "2026-12-09T21:57:26.483Z",
+  "features": {
+    "roundChronicle": true
+  }
+}
