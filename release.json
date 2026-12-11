@@ -1,8 +1,8 @@
 {
   "name": "Predict 90",
-  "sourceCommit": "87de7a95c885d97368d86dcc965cdab6b32d6983",
+  "sourceCommit": "6639e9b4c112ef06f4bf6c1d91c6cd2f8520247e",
   "sourceBranch": "main",
-  "publishedAt": "2026-12-11T16:41:22.570Z",
+  "publishedAt": "2026-12-11T17:16:23.766Z",
   "features": {
     "roundChronicle": true,
     "champions": true,
